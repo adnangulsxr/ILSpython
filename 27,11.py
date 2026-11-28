@@ -11,3 +11,6 @@
 # list=[i.upper() for i in names if i.startswith('a')]
 # print(list)
 tuple1=(1,2,3,4,5)
+
+  git config --global user.email mythmalt@yahoo.com
+  git config --global user.name adnangulsxr
