@@ -1,5 +1,5 @@
 """SecureBank: a CLI bank with hashed logins and a tamper-evident ledger.
-Run in the VS Code terminal:  python securebank.py   (no installs needed)
+Run in the VS Code terminal:
 """
 import getpass
 import hashlib
